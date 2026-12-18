@@ -1,22 +1,33 @@
-# Quiet Moments — V3 Warm Editorial + Fine Art
+# SANDI PHOTOGRAPHY — V4
 
-## Add your own photos
-Put your JPG images in the `assets` folder using these filenames:
-- `hero.jpg` — large landscape image for the opening section
-- `photo-01.jpg` to `photo-06.jpg` — six gallery photographs
-- `about.jpg` — personal photograph for the About section
+## Folder structure
+```
+sandi-photography/
+  index.html        Website structure
+  css/style.css     Design & colors
+  js/photos.js      ← ဓာတ်ပုံစာရင်း၊ email၊ Journal ကို ဒီမှာပြင်မယ်
+  js/script.js      Gallery functions (မပြင်လည်းရ)
+  assets/photos/    ဓာတ်ပုံအားလုံး
+  assets/logo/
+```
 
-Choose images around 1400 px or larger on the long edge. Keep your original photos backed up.
+## ဓာတ်ပုံအသစ်ထည့်နည်း
+1. ဓာတ်ပုံကို `assets/photos/` ထဲထည့်ပါ (ဥပမာ `quiet-tokyo.jpg`)
+2. `js/photos.js` ထဲက `PHOTOS` စာရင်းအောက်ဆုံးမှာ ထပ်ထည့်ပါ
+```js
+{ title: "Quiet Tokyo", category: "Street", image: "assets/photos/quiet-tokyo.jpg", year: "2026", place: "Tokyo, Japan" },
+```
+3. Save လုပ်ပြီး browser ကို refresh လုပ်ပါ။ HTML ပြင်စရာမလိုပါ။
 
-## Personalize
-In `index.html`, replace `YOUR_EMAIL@example.com` with your contact email. Edit the captions and locations to match your photographs.
+## ပထမဆုံး ပြင်ရမယ့်အရာများ (`js/photos.js`)
+- `SITE.email` နဲ့ `SITE.instagram`
+- `IMAGES.hero` နဲ့ `IMAGES.about` ပုံများ
+- ပုံ ၁၅–၂၀ ခန့်နဲ့ စပါ (ပုံအရွယ် long edge 1400px+)
 
-## Update your existing GitHub Pages project
-Copy `index.html`, `style.css`, `script.js`, and `README.md` into your existing project folder. Keep the `.git` folder and your existing `assets` folder; do not delete your original photos. Add/rename your chosen photos as listed above.
-
-Preview by opening `index.html`, then publish:
+## GitHub Pages
 ```bash
 git add .
-git commit -m "Create warm editorial photography portfolio"
+git commit -m "SANDI PHOTOGRAPHY V4"
 git push origin main
 ```
+`.git` folder နဲ့ မူရင်းဓာတ်ပုံတွေကို မဖျက်ပါနဲ့။
