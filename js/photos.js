@@ -14,7 +14,7 @@ const SITE = {
 // 2) Hero / About ပုံများ
 const IMAGES = {
   hero: "assets/photos/hero.JPG",
-  about: "assets/photos/about.JPG"
+  about: "assets/photos/photo-06.JPG"
 };
 
 // 3) Portfolio ဓာတ်ပုံစာရင်း — ပုံအသစ်ထည့်ချင်ရင် { ... }, တစ်ခု အောက်ဆုံးမှာ ထပ်ထည့်ပါ
