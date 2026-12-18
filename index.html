@@ -1,43 +1,27 @@
 <!doctype html>
-<html lang="en">
-<head>
+<html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#171713">
-<meta name="description" content="Sandi Photography — street, light and everyday stories.">
-<title>SANDI PHOTOGRAPHY — Quiet Moments</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<header class="topbar"><a class="brand" href="#home">SANDI<span>PHOTOGRAPHY</span></a>
-<nav><a href="#work">WORK</a><a href="#about">ABOUT</a><a href="#contact">CONTACT</a></nav>
-<span class="availability"><i></i> AVAILABLE FOR SELECT PROJECTS</span></header>
-<main>
-<section class="hero" id="home"><div class="hero-copy"><p class="eyebrow">STREET · LIGHT · EVERYDAY STORIES</p>
-<h1>Finding beauty<br>in the <em>ordinary.</em></h1><p class="intro">Small moments. Quiet light. Stories hiding in plain sight.</p>
-<a class="text-link" href="#work">EXPLORE THE PHOTOGRAPHS <span>↘</span></a></div>
-<div class="hero-visual"><div class="hero-frame"><img id="heroImage" src="assets/golden-light.jpg" alt="Golden light filtering through tree branches">
-<div class="slide-caption"><span id="slideNumber">01</span><span id="slideTitle">GOLDEN HOURS</span></div></div>
-<div class="slider-controls"><button id="prevSlide" aria-label="Previous photograph">←</button><div class="slider-progress"><span id="progressBar"></span></div><button id="nextSlide" aria-label="Next photograph">→</button></div></div>
-<div class="hero-index">PORTFOLIO / 2026</div></section>
-<section class="work section" id="work"><div class="section-heading"><div><p class="eyebrow">A COLLECTION OF MOMENTS</p><h2>Selected <em>work.</em></h2></div>
-<p class="section-note">A personal archive of places, light<br>and little details worth remembering.</p></div>
-<div class="filters" role="group" aria-label="Filter photographs">
-<button class="filter active" data-filter="all">ALL <span>02</span></button><button class="filter" data-filter="street">STREET</button>
-<button class="filter" data-filter="nature">NATURE</button><button class="filter" data-filter="light">LIGHT &amp; SHADOW</button>
-<button class="filter" data-filter="details">DETAILS</button><button class="filter" data-filter="travel">TRAVEL</button><button class="filter" data-filter="portrait">PORTRAIT</button></div>
-<div class="gallery" id="gallery">
-<button class="photo-card tall" data-category="nature light" data-src="assets/golden-light.jpg" data-title="Golden Hours"><img src="assets/golden-light.jpg" alt="Tree branches touched by warm golden light"><span class="photo-meta"><span>01 / NATURE · LIGHT</span><strong>Golden Hours ↗</strong></span></button>
-<button class="photo-card" data-category="nature details" data-src="assets/small-beauty.jpg" data-title="Small Beauty"><img src="assets/small-beauty.jpg" alt="A close-up detail of a leaf"><span class="photo-meta"><span>02 / NATURE · DETAILS</span><strong>Small Beauty ↗</strong></span></button>
-<div class="empty-state" id="emptyState" hidden>More photographs coming soon.</div></div></section>
-<section class="statement"><p class="eyebrow">THE WAY I SEE IT</p><p>“Photography is not always about the big moment.<br>Sometimes, it is about <em>noticing.</em>”</p><span>SANDI — PHOTOGRAPHER</span></section>
-<section class="about section" id="about"><div><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Quiet eyes.<br><em>Curious heart.</em></h2></div>
-<div class="about-copy"><p>I’m Sandi, a photographer drawn to natural light, everyday scenes and the beauty of simple details.</p><p>This portfolio is a growing collection of the moments I notice along the way.</p></div></section>
-<section class="contact section" id="contact"><p class="eyebrow">LET'S CONNECT</p><h2>Have a story<br>to <em>tell?</em></h2><p>For collaborations, photography projects or just a hello.</p><a class="contact-link" href="mailto:YOUR_EMAIL@example.com">GET IN TOUCH ↗</a></section>
+<meta name="description" content="Quiet Moments — photography by Sandi">
+<title>Quiet Moments — Photography by Sandi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a class="logo" href="#top">QUIET <i>MOMENTS</i></a><nav><a href="#work">Selected work</a><a href="#about">About</a><a href="#contact">Contact</a></nav><small>PHOTOGRAPHY PORTFOLIO · 2026</small></header>
+<main id="top">
+<section class="hero"><div class="hero-copy"><p class="eyebrow">A COLLECTION OF EVERYDAY BEAUTY</p><h1>Finding beauty<br>in the <em>in-between.</em></h1><p class="lead">Small stories, soft light, and the quiet poetry of ordinary days.</p><a class="link" href="#work">EXPLORE THE PHOTOGRAPHS <b>↘</b></a></div><figure><img src="assets/hero.jpg" alt="A quiet moment in warm natural light"><figcaption><span>01 / 04</span> A STUDY IN QUIET LIGHT</figcaption></figure><div class="side-note">STREET · LIGHT · NATURE · DETAILS</div></section>
+<div class="strip"><small>BASED IN JAPAN</small><p>Photography is a way of paying attention.</p><small>AVAILABLE FOR SELECT PROJECTS</small></div>
+<section class="work" id="work"><div class="heading"><div><p class="eyebrow">THE PORTFOLIO</p><h2>Selected <em>moments.</em></h2></div><p>A visual journal of places, passing light<br>and the details that stay with us.</p></div>
+<div class="filters"><button class="active" data-filter="all">All work</button><button data-filter="street">Street</button><button data-filter="light">Light & shadow</button><button data-filter="nature">Nature</button><button data-filter="details">Details</button></div>
+<div class="gallery">
+<button class="photo tall" data-category="street" data-title="Between stations" data-place="TOKYO, JAPAN"><img src="assets/photo-01.jpg" alt="Street photograph"><span>01　 BETWEEN STATIONS · STREET</span></button>
+<button class="photo wide" data-category="light" data-title="Late afternoon" data-place="JAPAN"><img src="assets/photo-02.jpg" alt="Afternoon light"><span>02　 LATE AFTERNOON · LIGHT</span></button>
+<button class="photo square" data-category="nature" data-title="A little green" data-place="JAPAN"><img src="assets/photo-03.jpg" alt="Nature detail"><span>03　 A LITTLE GREEN · NATURE</span></button>
+<button class="photo square offset" data-category="details" data-title="Things left behind" data-place="JAPAN"><img src="assets/photo-04.jpg" alt="Still life detail"><span>04　 THINGS LEFT BEHIND · DETAILS</span></button>
+<button class="photo wide" data-category="street" data-title="On the way home" data-place="JAPAN"><img src="assets/photo-05.jpg" alt="Street scene"><span>05　 ON THE WAY HOME · STREET</span></button>
+<button class="photo tall last" data-category="light" data-title="Window light" data-place="JAPAN"><img src="assets/photo-06.jpg" alt="Window light"><span>06　 WINDOW LIGHT · LIGHT</span></button>
+</div><p class="gallery-note">A FEW FRAMES FROM THE EVERYDAY — MORE STORIES TO COME.</p></section>
+<section class="about" id="about"><div class="about-label">02　 /　 THE PHOTOGRAPHER</div><div><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Slow down.<br><em>Look closer.</em></h2><p class="bio">I’m Sandi, a photographer drawn to honest moments, gentle colours and the beauty hiding in plain sight. This space is a collection of things I notice along the way — quiet streets, changing seasons, soft light and everyday life in Japan.</p><a class="link" href="#contact">SAY HELLO <b>↗</b></a></div><img src="assets/about.jpg" alt="Personal photograph"></section>
+<section class="contact" id="contact"><p class="eyebrow">FOR COLLABORATIONS & KIND WORDS</p><h2>Have a story<br>in <em>mind?</em></h2><a class="email" href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com　↗</a><footer><span>QUIET MOMENTS © 2026</span><a href="#top">BACK TO TOP ↑</a><span>MADE WITH ATTENTION</span></footer></section>
 </main>
-<footer><a class="brand" href="#home">SANDI<span>PHOTOGRAPHY</span></a><span>© 2026 SANDI. MADE WITH ATTENTION.</span><a href="#home">BACK TO TOP ↑</a></footer>
-<div class="lightbox" id="lightbox" aria-hidden="true"><button class="lightbox-close" id="closeLightbox" aria-label="Close">×</button>
-<button class="lightbox-prev" id="lightboxPrev" aria-label="Previous">←</button><img id="lightboxImage" src="" alt="">
-<button class="lightbox-next" id="lightboxNext" aria-label="Next">→</button><p id="lightboxCaption"></p></div>
+<div class="lightbox" aria-hidden="true"><button class="close">×</button><button class="prev">←</button><figure><img src="" alt=""><figcaption><span></span><small></small></figcaption></figure><button class="next">→</button></div>
 <script src="script.js"></script></body></html>

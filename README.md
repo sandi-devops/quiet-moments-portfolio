@@ -1,14 +1,22 @@
-# SANDI PHOTOGRAPHY — V2
-Responsive photography portfolio with an automatic hero slideshow, previous/next controls, category filters, image lightbox and mobile layout.
+# Quiet Moments — V3 Warm Editorial + Fine Art
 
-## Preview locally
-Run `python3 -m http.server 8000` in this folder, then open http://localhost:8000.
+## Add your own photos
+Put your JPG images in the `assets` folder using these filenames:
+- `hero.jpg` — large landscape image for the opening section
+- `photo-01.jpg` to `photo-06.jpg` — six gallery photographs
+- `about.jpg` — personal photograph for the About section
 
-## Add photographs
-1. Copy an image into `assets/` (example: `street-01.jpg`).
-2. To include it in the hero slideshow, add `{src:"assets/street-01.jpg",title:"STREET MOMENT"}` to the `slides` array in `script.js`.
-3. Add another `.photo-card` button in `index.html`. Set `data-src`, `data-title`, and `data-category`.
-4. Category values: `street`, `nature`, `light`, `details`, `travel`, `portrait`. Separate multiple categories with spaces.
+Choose images around 1400 px or larger on the long edge. Keep your original photos backed up.
 
-## Before publishing
-Replace `YOUR_EMAIL@example.com` in `index.html` with your contact email. When updating the existing GitHub repository, keep its `.git` folder.
+## Personalize
+In `index.html`, replace `YOUR_EMAIL@example.com` with your contact email. Edit the captions and locations to match your photographs.
+
+## Update your existing GitHub Pages project
+Copy `index.html`, `style.css`, `script.js`, and `README.md` into your existing project folder. Keep the `.git` folder and your existing `assets` folder; do not delete your original photos. Add/rename your chosen photos as listed above.
+
+Preview by opening `index.html`, then publish:
+```bash
+git add .
+git commit -m "Create warm editorial photography portfolio"
+git push origin main
+```
