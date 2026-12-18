@@ -1,22 +1,14 @@
-# Sandi — Quiet Moments Photography Portfolio
-
-A simple, responsive static photography portfolio.
+# SANDI PHOTOGRAPHY — V2
+Responsive photography portfolio with an automatic hero slideshow, previous/next controls, category filters, image lightbox and mobile layout.
 
 ## Preview locally
-Open `index.html` in a browser.
+Run `python3 -m http.server 8000` in this folder, then open http://localhost:8000.
 
-## Publish with GitHub Pages
-1. Create a GitHub repository (for example: `quiet-moments-portfolio`).
-2. Upload **all files and folders** from this project. Keep the `assets` folder.
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch `main`, folder `/ (root)`, then Save.
-6. Wait for GitHub Pages to publish the site. The URL will appear in the Pages section.
+## Add photographs
+1. Copy an image into `assets/` (example: `street-01.jpg`).
+2. To include it in the hero slideshow, add `{src:"assets/street-01.jpg",title:"STREET MOMENT"}` to the `slides` array in `script.js`.
+3. Add another `.photo-card` button in `index.html`. Set `data-src`, `data-title`, and `data-category`.
+4. Category values: `street`, `nature`, `light`, `details`, `travel`, `portrait`. Separate multiple categories with spaces.
 
-## Customize later
-- Replace `assets/golden-light.jpg` and `assets/small-beauty.jpg` with your preferred photos (keep the same filenames), or update the image paths in `index.html`.
-- Edit the About text in `index.html`.
-- Replace `hello@example.com` with your contact email.
-- Adjust colors and layout in `style.css`.
-
-No build tools or framework are required.
+## Before publishing
+Replace `YOUR_EMAIL@example.com` in `index.html` with your contact email. When updating the existing GitHub repository, keep its `.git` folder.
